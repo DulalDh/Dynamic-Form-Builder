@@ -1,0 +1,66 @@
+{
+  "forms": [
+    {
+      "id": "sample-form-1",
+      "name": "Contact Form",
+      "description": "A sample contact form",
+      "version": 1,
+      "fields": [
+        {
+          "id": "field-1",
+          "type": "text",
+          "label": "Full Name",
+          "required": true,
+          "grid": 6,
+          "validation": {
+            "minLength": 2,
+            "maxLength": 100
+          }
+        },
+        {
+          "id": "field-2",
+          "type": "email",
+          "label": "Email Address",
+          "required": true,
+          "grid": 6
+        },
+        {
+          "id": "field-3",
+          "type": "select",
+          "label": "Subject",
+          "required": true,
+          "grid": 12,
+          "options": [
+            {
+              "label": "General Inquiry",
+              "value": "general"
+            },
+            {
+              "label": "Support",
+              "value": "support"
+            },
+            {
+              "label": "Sales",
+              "value": "sales"
+            }
+          ]
+        },
+        {
+          "id": "field-4",
+          "type": "text",
+          "label": "Message",
+          "required": false,
+          "grid": 12,
+          "condition": {
+            "fieldId": "field-1",
+            "operator": "equals",
+            "value": "dulal"
+          }
+        }
+      ],
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2026-04-26T11:19:37.576Z"
+    }
+  ],
+  "submissions": []
+}
